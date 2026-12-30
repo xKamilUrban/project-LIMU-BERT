@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.widgets import TextBox, Button
 
-file_path = "../data/walking_20260608_171650.csv"
+file_path = "../data/pushups_20260608_152751.csv"
 
 if not os.path.exists(file_path):
     print(f"Error: File {file_path} does not exist.")

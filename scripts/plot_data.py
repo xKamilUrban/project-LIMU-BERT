@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-file_path = "../data/jumping_jacks_20260607_215611.csv"
+file_path = "../data/pushups_20260608_152751.csv.bak"
 
 df = pd.read_csv(file_path)
 
